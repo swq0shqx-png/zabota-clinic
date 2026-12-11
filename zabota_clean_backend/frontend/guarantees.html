@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html data-anim="on" data-fs="1" data-img="on" data-ls="0" data-theme="def" lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Гос. гарантии — Забота, Тольятти</title>
+<meta content="Информация о бесплатной медицинской помощи" name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--brand:#00a89d;--brand-d:#007a71;--brand-l:#e4f5f3;--ink:#17313a;--mut:#4a5f66;--bg:#f3f8f8;--card:#fff;--line:#d5e5e4;--r:24px;--fs:1}
+html[data-theme=bw]{--brand:#000;--brand-d:#000;--brand-l:#fff;--ink:#000;--mut:#000;--bg:#fff;--card:#fff;--line:#000}
+html[data-theme=wb]{--brand:#fff;--brand-d:#fff;--brand-l:#000;--ink:#fff;--mut:#fff;--bg:#000;--card:#000;--line:#fff}
+html[data-theme=yb]{--brand:#ffd800;--brand-d:#ffd800;--brand-l:#0b1f6b;--ink:#ffd800;--mut:#ffd800;--bg:#06124a;--card:#0b1f6b;--line:#ffd800}
+html[data-theme=wb] .btn,html[data-theme=yb] .btn{color:#000}
+html[data-theme=bw] .btn{color:#fff}
+html[data-fs="2"]{--fs:1.25}html[data-fs="3"]{--fs:1.5}
+html[data-ls="1"] body{letter-spacing:.08em;word-spacing:.12em}
+html[data-img=off] img{display:none}html[data-img=gray] img{filter:grayscale(1)}
+html[data-anim=off] *{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}html{font-size:calc(16px*var(--fs));scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+html[data-ls="1"] body{line-height:1.9}
+img{max-width:100%;display:block}a{color:var(--brand-d)}h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+html[data-theme=def] :focus-visible{outline-color:#17313a;box-shadow:0 0 0 6px #fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--brand-d);color:#fff;padding:10px 16px;border-radius:12px;z-index:99}.skip:focus{left:8px}
+.btn{display:inline-flex;align-items:center;gap:.6em;min-height:48px;padding:.7em 1.4em;border-radius:999px;border:2px solid var(--brand-d);background:var(--brand-d);color:#fff;font:700 1rem Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--brand-d)}
+html[data-theme=wb] .btn.ghost,html[data-theme=yb] .btn.ghost{color:var(--ink)}
+.ic{width:1.4em;height:1.4em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* верх */
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px;padding-top:14px;padding-bottom:14px}
+.top img{display:block!important;height:72px;width:270px;max-width:100%;object-fit:contain}.top .sp{flex:1}
+.top p{margin:0;font-size:.92rem;color:var(--mut)}.top b{display:block;font-size:1.35rem;color:var(--brand-d)}.top a b{text-decoration:none}
+nav{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center}
+.burger{display:none}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+nav li{position:relative}
+nav a,nav summary{display:block;padding:14px 14px;color:var(--ink);font-weight:600;text-decoration:none;cursor:pointer;list-style:none}
+nav a:hover,nav a[aria-current],nav li:hover>a,nav summary:hover{color:var(--brand-d);background:var(--brand-l)}
+nav li ul{display:none;position:absolute;left:0;top:100%;min-width:260px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 14px 30px #0a3a3a22;flex-direction:column}
+nav li:hover>ul,nav li:focus-within>ul{display:flex}
+nav li ul a{border-radius:10px;padding:10px 14px;font-weight:500}
+/* hero */
+.hero{margin-top:22px;box-shadow:0 18px 50px #0a3a3a12;border-radius:32px;overflow:hidden;position:relative;background:var(--card);border:1px solid var(--line)}
+.slide{display:none;position:relative;min-height:400px;grid-template-columns:1.1fr 1fr;align-items:center}
+.slide.on{display:grid;animation:fade .5s}@keyframes fade{from{opacity:0}}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.slide:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--card) 35%,transparent 75%)}
+html[data-img=off] .slide:after{display:none}
+.slide div{position:relative;z-index:2;padding:48px 48px 70px}
+.slide small{display:inline-block;background:var(--brand-l);color:var(--brand-d);font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.slide h1,.slide h2{font-size:clamp(2rem,4.2vw,3.2rem);font-weight:800;margin-bottom:.4em}.slide p{font-size:1.15rem;color:var(--mut);max-width:30ch;margin:0 0 22px}
+.ctl{position:absolute;z-index:3;left:48px;bottom:22px;display:flex;gap:10px;align-items:center}
+.ctl button{width:44px;height:44px;border-radius:50%;border:2px solid var(--brand-d);background:var(--card);color:var(--brand-d);cursor:pointer;font-weight:800}
+.ctl .dot{width:44px;height:44px;background:none;border:0;position:relative}.ctl .dot:after{content:"";position:absolute;left:12px;top:19px;width:20px;height:6px;border-radius:9px;background:var(--line)}.ctl .dot[aria-current=true]:after{background:var(--brand-d)}
+/* карточки быстрых действий */
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:24px 0}
+.quick a{position:relative;box-shadow:0 12px 30px #0a3a3a12;border-radius:var(--r);overflow:hidden;min-height:220px;display:flex;align-items:flex-end;text-decoration:none;background:var(--brand-d)}
+.quick img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quick span{position:relative;margin:14px;padding:12px 18px;background:var(--card);color:var(--ink);font-weight:800;border-radius:16px;display:flex;gap:10px;align-items:center;width:calc(100% - 28px);justify-content:space-between}
+/* секции */
+section{padding:44px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:24px}
+.about h2{font-size:1.9rem}.feat{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:24px}
+.feat div{display:flex;gap:14px}.feat .ic{width:48px;height:48px;padding:11px;background:var(--brand-l);color:var(--brand-d);border-radius:16px}
+.feat h3{font-size:1.05rem;margin:0 0 4px}.feat p{margin:0;color:var(--mut);font-size:.95rem}
+form label{display:block;font-weight:700;margin:12px 0 4px}
+input[type=text],input[type=email],textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 14px}
+input:focus,textarea:focus{border-color:var(--brand-d)}textarea{min-height:110px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:14px 0}.chk input{width:22px;height:22px;margin-top:3px;accent-color:var(--brand-d)}.chk label{margin:0;font-weight:500}
+.err{color:#b3261e;font-size:.9rem;min-height:1.2em;margin:2px 0}html[data-theme=wb] .err,html[data-theme=yb] .err{color:#ff9d94}
+.ok{background:var(--brand-l);border:2px solid var(--brand-d);border-radius:14px;padding:14px;font-weight:700;margin-top:12px}
+.hp{position:absolute;left:-9999px}
+.care{display:grid;grid-template-columns:1fr 1.5fr;gap:24px;align-items:center;margin-bottom:24px}
+.care img{border-radius:var(--r);width:100%;aspect-ratio:16/9;object-fit:cover}.care h2{font-size:1.9rem}.care p{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sp-c{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;transition:transform .15s,box-shadow .15s}
+.sp-c:hover{transform:translateY(-3px);box-shadow:0 14px 28px #0a3a3a1c}
+.sp-c .ic{width:52px;height:52px;padding:12px;border-radius:16px;background:var(--brand-l);color:var(--brand-d);margin-bottom:12px}
+.sp-c h3{font-size:1.05rem;margin-bottom:4px}.sp-c p{margin:0;color:var(--mut);font-size:.95rem}
+.map{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;border-radius:var(--r)}
+.ct{display:grid;gap:18px;align-content:start}.ct h3{font-size:.95rem;color:var(--mut);margin:0}.ct p{margin:0;font-weight:700}
+footer{background:var(--brand-d);color:#fff;padding:36px 0;margin-top:20px}
+html[data-theme=wb] footer,html[data-theme=yb] footer{background:var(--card);border-top:2px solid var(--line);color:var(--ink)}
+html[data-theme=bw] footer{background:#000}
+footer a{color:inherit}footer .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}footer p{margin:.2em 0}.fb{grid-column:1/-1;border-top:1px solid #fff5;padding-top:16px;opacity:.95}
+/* панель слабовидящих */
+.vi{position:fixed;inset:auto 16px 16px auto;z-index:50}
+.vi-p{display:none;position:absolute;bottom:62px;right:0;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:3px solid var(--brand-d);border-radius:20px;padding:18px;box-shadow:0 18px 40px #0005}
+.vi-p.open{display:block}.vi-p h2{font-size:1.1rem}.vi-p fieldset{border:0;padding:0;margin:0 0 12px}.vi-p legend{font-weight:800;margin-bottom:6px}
+.vi-p .row{display:flex;flex-wrap:wrap;gap:8px}.vi-p button{min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--brand-d);background:var(--card);color:var(--ink);font:700 1rem Manrope,sans-serif;cursor:pointer}
+.vi-p button[aria-pressed=true]{background:var(--brand-d);color:#fff}
+html[data-theme=wb] .vi-p button[aria-pressed=true],html[data-theme=yb] .vi-p button[aria-pressed=true]{color:#000}
+@media(max-width:900px){.slide{grid-template-columns:1fr}.slide:after{background:linear-gradient(0deg,var(--card) 45%,transparent)}.slide div{padding:200px 22px 80px}.ctl{left:22px}
+.quick,.grid,.about,.care,.map,footer .wrap,.feat{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}
+.burger{display:inline-flex;margin:8px 0}nav ul{display:none;flex-direction:column;width:100%}nav ul.open{display:flex}nav .wrap{flex-wrap:wrap}
+nav li ul{display:flex;position:static;border:0;box-shadow:none;padding:0 0 0 14px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+
+.page-intro{margin:28px 0 22px;padding:34px 38px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 12px 34px #0a3a3a0d}
+.page-intro .eyebrow{display:inline-block;color:var(--brand-d);font-weight:800;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.page-intro h1{font-size:clamp(2rem,4vw,3rem);margin:0 0 10px;color:var(--ink)}
+.page-intro p{font-size:1.08rem;color:var(--mut);max-width:850px;margin:0}
+.page-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;margin:0 0 46px}
+.page-panel,.page-aside{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:0 12px 34px #0a3a3a0d}
+.page-panel h2,.page-aside h3{color:var(--brand-d);margin:0 0 14px}
+.page-panel p,.page-panel li{color:var(--mut)}
+.page-panel li{margin:7px 0}
+.page-panel a,.page-aside a{color:var(--brand-d)}
+.page-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.page-link{display:block;padding:17px 18px;background:var(--brand-l);border:1px solid var(--line);border-radius:16px;text-decoration:none;font-weight:700;color:var(--brand-d)}
+.notice{padding:16px 18px;background:var(--brand-l);border-left:4px solid var(--brand);border-radius:12px;color:var(--ink);margin:18px 0}
+.breadcrumbs{font-size:.9rem;color:var(--mut);margin:20px 0 0}
+.breadcrumbs a{color:var(--brand-d)}
+@media(max-width:850px){.page-grid{grid-template-columns:1fr}.page-intro{padding:24px}.page-links{grid-template-columns:1fr}}
+
+/* Обновлённые информационные блоки */
+.data-note{padding:14px 18px;border-left:4px solid var(--brand);background:var(--brand-l);border-radius:12px;margin:18px 0;color:var(--ink)}
+.staff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px;margin:20px 0}
+.staff-card,.info-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 24px #0a3a3a0b}
+.staff-card h3{margin:0 0 6px;font-size:1.05rem}.staff-card .role{color:var(--brand-d);font-weight:800;margin:0 0 10px}.staff-card p{margin:6px 0;color:var(--mut);font-size:.94rem}
+.staff-card details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}.staff-card summary{cursor:pointer;color:var(--brand-d);font-weight:700}
+.price-tools{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}.price-tools input{max-width:440px;flex:1;min-width:220px}
+.price-table{width:100%;border-collapse:collapse;margin:12px 0 28px;background:var(--card);border-radius:14px;overflow:hidden;font-size:.94rem}
+.price-table th,.price-table td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.price-table th{background:var(--brand-l);color:var(--ink)}.price-table td:last-child,.price-table th:last-child{white-space:nowrap;text-align:right;font-weight:800}.price-table tr:last-child td{border-bottom:0}
+.price-section{margin:28px 0}.price-section h2{margin-bottom:10px}.muted{color:var(--mut)}
+@media(max-width:640px){.price-table{font-size:.84rem}.price-table th,.price-table td{padding:8px 7px}.price-table td:first-child{display:none}.price-table th:first-child{display:none}}
+</style>
+<style data-beta-style="1">.beta-note{background:#e8f7f5;border:1px solid #b9e5df;color:#176b65;border-radius:12px;padding:12px 16px;margin:0 0 18px;font-size:.88rem;font-weight:700}.table-wrap{overflow-x:auto;margin:16px 0}article table{width:100%;border-collapse:collapse;min-width:520px}article th,article td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}article th{background:var(--brand-l);color:var(--brand-d)}</style></head>
+<body>
+<svg aria-hidden="true" height="0" style="position:absolute" width="0">
+<symbol id="i-steth" viewbox="0 0 24 24"><path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v2a5 5 0 0 0 10 0v-2"></path><circle cx="20" cy="11" r="2"></circle></symbol>
+<symbol id="i-plus" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8M8 12h8"></path></symbol>
+<symbol id="i-gut" viewbox="0 0 24 24"><path d="M8 4v6c0 3 4 3 4 6a3 3 0 0 0 6 0V9a3 3 0 0 0-6 0"></path></symbol>
+<symbol id="i-brain" viewbox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-1 5 3 3 0 0 0 2 5 3 3 0 0 0 5 1V5a2 2 0 0 0-3-1zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 1 5 3 3 0 0 1-2 5 3 3 0 0 1-5 1"></path></symbol>
+<symbol id="i-pulse" viewbox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"></path></symbol>
+<symbol id="i-fem" viewbox="0 0 24 24"><circle cx="12" cy="8" r="5"></circle><path d="M12 13v8M9 18h6"></path></symbol>
+<symbol id="i-bone" viewbox="0 0 24 24"><path d="M7 5a2 2 0 1 0-2 2l10 10a2 2 0 1 0 2-2z"></path></symbol>
+<symbol id="i-eye" viewbox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></symbol>
+<symbol id="i-ear" viewbox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-6 0"></path><path d="M11 9a1 1 0 0 1 2 0"></path></symbol>
+<symbol id="i-clock" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></symbol>
+<symbol id="i-doc" viewbox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"></path></symbol>
+<symbol id="i-award" viewbox="0 0 24 24"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 14 7 21l5-3 5 3-1.5-7"></path></symbol>
+<symbol id="i-eyeb" viewbox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></symbol>
+<symbol id="i-arr" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol>
+</svg>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="top"><div class="wrap">
+<a href="index.html"><img alt="Центр здоровой семьи «Забота» — на главную" height="77" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MjAgMTEyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCBkIj4KPHRpdGxlIGlkPSJ0Ij7Ql9Cw0LHQvtGC0LAg4oCUINGG0LXQvdGC0YAg0LfQtNC+0YDQvtCy0L7QuSDRgdC10LzRjNC4PC90aXRsZT48ZGVzYyBpZD0iZCI+0JHQuNGA0Y7Qt9C+0LLRi9C5INC30L3QsNC6INGB0LXRgNC00YbQsCDQuCDRgdC10LzRjNC4INGA0Y/QtNC+0Lwg0YEg0L3QsNC30LLQsNC90LjQtdC8INC60LvQuNC90LjQutC4PC9kZXNjPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMTZiOGFkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDA3YTcxIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHg9IjUiIHk9IjciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgcng9IjMwIiBmaWxsPSIjZTRmNWYzIi8+CjxwYXRoIGQ9Ik01MyA4MkM0MiA3MiAyMiA1NyAyMiAzOWMwLTEyIDktMjEgMjEtMjEgNyAwIDEzIDQgMTcgMTAgNC02IDEwLTEwIDE3LTEwIDEyIDAgMjEgOSAyMSAyMSAwIDE4LTIwIDMzLTMxIDQzbC03IDZ6IiBmaWxsPSJ1cmwoI2cpIi8+CjxjaXJjbGUgY3g9IjQ5IiBjeT0iNDMiIHI9IjYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI2OCIgY3k9IjQzIiByPSI2IiBmaWxsPSIjZmZmIi8+CjxwYXRoIGQ9Ik0zOSA2NWMxLTkgNy0xNCAxNS0xNHMxNCA1IDE1IDE0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxwYXRoIGQ9Ik01OCA2NGMyLTggOC0xMiAxNS0xMiA4IDAgMTQgNiAxNCAxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8dGV4dCB4PSIxMTkiIHk9IjU4IiBmb250LWZhbWlseT0iTWFucm9wZSxBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjQzIiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjMDA3YTcxIj7Ql9Cw0LHQvtGC0LA8L3RleHQ+Cjx0ZXh0IHg9IjEyMiIgeT0iODIiIGZvbnQtZmFtaWx5PSJNYW5yb3BlLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSIxLjMiIGZpbGw9IiM0YTVmNjYiPtCm0JXQndCi0KAg0JfQlNCe0KDQntCS0J7QmSDQodCV0JzQrNCYPC90ZXh0Pjwvc3ZnPg==" width="275"/></a>
+<span class="sp"></span>
+<p><b>Тольятти</b>ул. 50 лет Октября, дом 20а, 3 этаж</p>
+<p><a href="tel:+78482223022" style="text-decoration:none"><b>(8482) 22-30-22</b></a>работаем по будням — 8:00–19:00</p>
+<p><button class="btn ghost" data-vi-open="" type="button"><svg class="ic"><use href="#i-eyeb"></use></svg>Версия для слабовидящих</button><br/><a href="sitemap.html">Карта сайта</a></p>
+</div></header>
+<nav aria-label="Главное меню"><div class="wrap">
+<button aria-controls="menu" aria-expanded="false" class="btn ghost burger" type="button">Меню</button>
+<ul id="menu">
+<li><a href="index.html">Главная</a></li>
+<li><a href="clinic.html">Клиника</a><ul>
+<li><a href="documents.html">Документы</a></li>
+<li><a href="authorities.html">Контролирующие органы</a></li>
+<li><a href="vacancies.html">Вакансии</a></li>
+<li><a href="gallery.html">Фотогалерея</a></li>
+<li><a aria-current="page" href="guarantees.html">Гос.гарантии</a></li></ul></li>
+<li><a href="services.html">Услуги и цены</a></li>
+<li><a href="specialists.html">Специалисты</a></li>
+<li><a href="departments.html">Отделения</a><ul>
+<li><a href="therapy.html">Терапия</a></li>
+<li><a href="pediatrics.html">Педиатрия</a></li>
+<li><a href="neurology.html">Неврология</a></li>
+<li><a href="gastroenterology.html">Гастроэнтерология</a></li>
+<li><a href="rheumatology.html">Ревматология</a></li>
+<li><a href="gynecology.html">Гинекология</a></li>
+<li><a href="ultrasound.html">Кабинет УЗИ</a></li>
+<li><a href="tests.html">Прием анализов</a></li>
+<li><a href="laser.html">Лазеротерапия</a></li>
+<li><a href="physiotherapy.html">Физиотерапия</a></li>
+<li><a href="colposcopy.html">Видеокольпоскопия</a></li>
+<li><a href="massage.html">Кабинет массажа</a></li></ul></li>
+<li><a href="news.html">Новости</a></li>
+<li><a href="reviews.html">Отзывы</a></li>
+<li><a href="contacts.html">Контакты</a></li>
+<li><a href="search.html">Поиск</a></li>
+</ul></div></nav>
+<main class="wrap" id="main"><div class="wrap breadcrumbs"><a href="index.html">Главная</a> / Клиника / Гос. гарантии</div><div class="wrap page-intro"><span class="eyebrow">Клиника</span><h1>Государственные гарантии</h1><p>Раздел в процессе разработки</p></div><div class="wrap page-grid"><article class="page-panel"><h2>Государственные гарантии</h2><p class="data-note">Раздел в процессе разработки.</p></article></div></main>
+<footer><div class="wrap">
+<div><b>Наш адрес:</b><p>445022, г. Тольятти,<br/>ул. 50 лет Октября, дом 20а</p></div>
+<div><b>Приемная</b><p>Офис: 8 (8482) 22-30-22</p><p>Факс: 8 (8482) 22-31-01</p></div>
+<div><b>E-mail почта</b><p><a href="mailto:czs-zabota@mail.ru">czs-zabota@mail.ru</a></p><p>принимает 24×7</p></div>
+<p class="fb">ООО Центр Здоровой Семьи «ЗАБОТА», комплексные проверки в 1 здании.<br/>© Медицинская Клиника ЗАБОТА.</p>
+</div></footer>
+<div class="vi">
+<div aria-label="Настройки для слабовидящих" class="vi-p" id="vip" role="dialog">
+<h2>Версия для слабовидящих</h2>
+<fieldset><legend>Размер шрифта</legend><div class="row" data-g="fs"><button data-v="1" type="button">A</button><button data-v="2" style="font-size:1.2rem" type="button">A+</button><button data-v="3" style="font-size:1.4rem" type="button">A++</button></div></fieldset>
+<fieldset><legend>Цвета сайта</legend><div class="row" data-g="theme"><button data-v="def" type="button">Обычные</button><button data-v="bw" type="button">Чёрное на белом</button><button data-v="wb" type="button">Белое на чёрном</button><button data-v="yb" type="button">Жёлтое на синем</button></div></fieldset>
+<fieldset><legend>Интервалы</legend><div class="row" data-g="ls"><button data-v="0" type="button">Обычные</button><button data-v="1" type="button">Увеличенные</button></div></fieldset>
+<fieldset><legend>Изображения</legend><div class="row" data-g="img"><button data-v="on" type="button">Включены</button><button data-v="gray" type="button">Чёрно-белые</button><button data-v="off" type="button">Выключены</button></div></fieldset>
+<fieldset><legend>Анимация</legend><div class="row" data-g="anim"><button data-v="on" type="button">Включена</button><button data-v="off" type="button">Выключена</button></div></fieldset>
+<div class="row"><button id="rst" type="button">Сбросить</button><button id="cls" type="button">Закрыть</button></div>
+</div>
+<button aria-controls="vip" aria-expanded="false" class="btn" data-vi-open="" id="vib" type="button"><svg class="ic"><use href="#i-eyeb"></use></svg>Для слабовидящих</button>
+</div>
+<script>(()=>{const bg=document.querySelector('.burger'),mn=document.querySelector('#menu');if(bg&&mn)bg.addEventListener('click',()=>{let o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});const vip=document.querySelector('#vip'),vib=document.querySelector('#vib');document.querySelectorAll('[data-vi-open]').forEach(b=>b.addEventListener('click',()=>{if(vip){vip.classList.toggle('open');vib?.setAttribute('aria-expanded',vip.classList.contains('open'))}}));document.querySelector('#cls')?.addEventListener('click',()=>{vip?.classList.remove('open');vib?.setAttribute('aria-expanded','false')});})();</script><script src="/static/api-client.js" defer></script></body>
+</html>
